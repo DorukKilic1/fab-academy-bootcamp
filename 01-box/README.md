@@ -10,9 +10,9 @@ Our teacher gave us a cube and asked us to measure it and design the same one in
 - Dimensions: TODO (outer size, wall thickness, lid size, mm)
 - Design decisions: TODO
 
-![Measuring the reference cube with calipers](images/process-01.jpg)
+<img src="images/process-01.jpg" alt="Measuring the reference cube with calipers" width="300">
 
-Measuring the cube with calipers.
+Measuring The Cube
 
 ## 2. Tools, software and materials
 
@@ -40,7 +40,7 @@ I split the design into separate parts and put them together in an assembly:
 | lid of lid | Small cover that sits on the lid around the screen opening |
 | Assembly 1 | All parts put together |
 
-![Final assembly in Onshape](images/design-01.png)
+<img src="images/design-01.png" alt="Final assembly in Onshape" width="450">
 
 The assembly in Onshape.
 
@@ -50,7 +50,7 @@ TODO: how I modelled it. All the parts are in the Onshape link above.
 
 The parts were 3D printed. TODO
 
-<!-- ![Printing](images/process-02.jpg) -->
+<!-- <img src="images/process-02.jpg" alt="Printing" width="450"> -->
 
 ## 4. Problems, failed attempts and solutions
 
@@ -63,7 +63,7 @@ The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/do
 - Solution: TODO
 - CAD: Onshape version history
 
-<!-- ![Attempt 1](images/fail-01.jpg) -->
+<!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="450"> -->
 
 ## 5. What I learned
 
@@ -73,7 +73,7 @@ The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/do
 
 ### Final result
 
-<!-- ![Final cube](images/final-01.jpg) -->
+<!-- <img src="images/final-01.jpg" alt="Final cube" width="450"> -->
 
 Quality check:
 
