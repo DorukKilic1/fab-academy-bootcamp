@@ -29,13 +29,13 @@ Touch pad pins: Q0 = D10, Q1 = D9, Q2 = D8, Q3 = D1, Q4 = D7, Q5 = D0
 
 TODO
 
-<!-- ![Soldering](images/process-01.jpg) -->
+<!-- <img src="images/process-01.jpg" alt="Soldering" width="450"> -->
 
 ### 3.2 Programming
 
 TODO
 
-<!-- ![First code running](images/process-02.jpg) -->
+<!-- <img src="images/process-02.jpg" alt="First code running" width="450"> -->
 
 ## 4. Problems, failed attempts and solutions
 
@@ -45,7 +45,7 @@ TODO
 - Why: TODO
 - Solution: TODO
 
-<!-- ![Problem](images/fail-01.jpg) -->
+<!-- <img src="images/fail-01.jpg" alt="Problem" width="450"> -->
 
 ## 5. What I learned
 
@@ -53,11 +53,11 @@ TODO
 
 ## 6. Final result and future improvements
 
-![Front of the board](images/final-01.jpg)
+<img src="images/final-01.jpg" alt="Front of the board" width="450">
 
-![Back of the board](images/final-02.jpg)
+<img src="images/final-02.jpg" alt="Back of the board" width="450">
 
-<!-- ![](images/final-03.jpg) -->
+<!-- <img src="images/final-03.jpg" width="450"> -->
 
 ### What I would improve
 
