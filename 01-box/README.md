@@ -1,70 +1,71 @@
-# 01 — Box (Cube)
+# 01 Cube
 
-> Status: in progress · Fab Academy Bootcamp
-
-Every section below should have photos or screenshots from the process — not only the final product.
+Status: in progress
 
 ## 1. Purpose and design decisions
 
-What the box is for, its size, and why I designed it this way.
+Our teacher gave us a cube and asked us to measure it and design the same one in Onshape. We will add electronics to it later in the bootcamp.
 
 - Purpose: TODO
-- Dimensions: TODO (inner / outer, mm)
-- Joint type and why: TODO (e.g. finger joints, press-fit)
-- Parametric design: TODO (material thickness, kerf, dimensions as parameters)
+- Dimensions: TODO (outer size, wall thickness, lid size, mm)
+- Design decisions: TODO
 
-<!-- ![Sketch / first idea](images/design-01.png) -->
+![Measuring the reference cube with calipers](images/process-01.jpg)
+
+Measuring the cube with calipers.
 
 ## 2. Tools, software and materials
 
 | Item | Details |
 |---|---|
-| Design software | TODO |
-| Machine | TODO |
-| Material | TODO (type and measured thickness) |
-| Machine settings | TODO (power / speed / passes) |
-| Other tools | TODO (calipers, sandpaper…) |
+| Design software | Onshape |
+| Measuring | Digital calipers |
+| Machine | 3D printer (TODO model) |
+| Material | TODO (e.g. PLA) |
+| Print settings | TODO (layer height, infill, supports) |
 
 ## 3. Design and fabrication process
 
 ### 3.1 Design
 
-How I built the model, step by step, with screenshots.
+Onshape document: [Boot_Camp](https://cad.onshape.com/documents/700f41f7613bf712f36756ad/w/e2282bd356010de22d5f78ab/e/9e11097cf8adf3d62f581004)
 
-<!-- ![CAD model](images/design-02.png) -->
+I split the design into separate parts and put them together in an assembly:
+
+| Part (Onshape tab) | What it is |
+|---|---|
+| Box | Main body with the side openings and bottom |
+| Side parts (5 of them) | Side panels with magnet holes |
+| Lid Of Box | Top cap with magnet holes and an opening for a screen |
+| lid of lid | Small cover that sits on the lid around the screen opening |
+| Assembly 1 | All parts put together |
+
+![Final assembly in Onshape](images/design-01.png)
+
+The assembly in Onshape.
+
+TODO: how I modelled it. All the parts are in the Onshape link above.
 
 ### 3.2 Fabrication
 
-How I cut/made it, with photos of me doing it.
+The parts were 3D printed. TODO
 
-<!-- ![Cutting](images/process-01.jpg) -->
-<!-- ![Assembly](images/process-02.jpg) -->
+<!-- ![Printing](images/process-02.jpg) -->
 
 ## 4. Problems, failed attempts and solutions
 
-Every attempt that didn't work, and what I changed for the next one.
+The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/documents/700f41f7613bf712f36756ad/w/e2282bd356010de22d5f78ab/e/9e11097cf8adf3d62f581004) version history. The photos here are of the printed parts.
 
 ### Attempt 1
 
 - What happened: TODO
 - Why: TODO
 - Solution: TODO
-- Files: `files/box-v1.*`
+- CAD: Onshape version history
 
 <!-- ![Attempt 1](images/fail-01.jpg) -->
 
-### Attempt 2
-
-- What happened: TODO
-- Why: TODO
-- Solution: TODO
-- Files: `files/box-v2.*`
-
-<!-- ![Attempt 2](images/fail-02.jpg) -->
-
 ## 5. What I learned
-
-Knowledge and skills I gained during the process.
 
 - TODO
 
@@ -72,21 +73,23 @@ Knowledge and skills I gained during the process.
 
 ### Final result
 
-<!-- ![Final box](images/final-01.jpg) -->
+<!-- ![Final cube](images/final-01.jpg) -->
 
 Quality check:
 
-- [ ] Joints press-fit without glue
-- [ ] Edges and corners square and flush
-- [ ] No burn marks on visible faces
-- [ ] Final dimensions match the design (measured with calipers)
+- [ ] Printed cube matches the original cube
+- [ ] Side panels and lid fit
+- [ ] Magnets and screen opening line up
 
 ### What I would improve
 
 - TODO
+- Next step: adding electronics
 
 ## Files
 
 | File | Description |
 |---|---|
-| TODO | TODO |
+| [Onshape document](https://cad.onshape.com/documents/700f41f7613bf712f36756ad/w/e2282bd356010de22d5f78ab/e/9e11097cf8adf3d62f581004) | CAD model (all parts and the assembly) |
+| `images/design-01.png` | Screenshot of the assembly |
+| `images/process-01.jpg` | Measuring the cube |
