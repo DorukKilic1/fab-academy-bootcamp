@@ -6,7 +6,7 @@ Documentation of my Fab Academy bootcamp assignments: what I designed, how I mad
 
 | # | Assignment | Status |
 |---|---|---|
-| 01 | [Box (cube)](01-box/) | In progress |
+| 01 | [Cube](01-box/) | In progress |
 | 02 | TBA | Not started |
 
 ## How each assignment is documented
