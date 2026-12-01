@@ -31,5 +31,5 @@ Each write-up covers:
 
 - **Fails stay in the repo.** Each failed attempt keeps its files and photos, plus what went wrong and what I changed.
 - **Image names:** `design-01.png`, `process-01.jpg`, `fail-01.jpg`, `final-01.jpg` … so they sort in order.
-- **New project:** copy [`_template/README.md`](_template/README.md) into a new folder like `02-project-name/`, add `files/` and `images/`, and add a row to the table above.
+- **New project:** copy [`_template/README.md`](_template/README.md) into a new folder like `02-project-name/`. Add `files/` and `images/` folders and a row to the table above.
 - **File versions:** `box-v1.dxf`, `box-v2.dxf` … `box-final.dxf` (use each project's own name).
