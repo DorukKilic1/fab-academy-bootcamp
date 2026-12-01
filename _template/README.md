@@ -12,7 +12,7 @@ What the project is for, its size and why I designed it this way.
 - Dimensions: TODO (inner / outer, mm)
 - Key design decisions and why: TODO
 
-<!-- ![Sketch / first idea](images/design-01.png) -->
+<!-- <img src="images/design-01.png" alt="Sketch / first idea" width="450"> -->
 
 ## 2. Tools, software and materials
 
@@ -30,14 +30,14 @@ What the project is for, its size and why I designed it this way.
 
 How I built the model, step by step, with screenshots.
 
-<!-- ![CAD model](images/design-02.png) -->
+<!-- <img src="images/design-02.png" alt="CAD model" width="450"> -->
 
 ### 3.2 Fabrication
 
 How I made it, with photos of me doing it.
 
-<!-- ![Cutting](images/process-01.jpg) -->
-<!-- ![Assembly](images/process-02.jpg) -->
+<!-- <img src="images/process-01.jpg" alt="Cutting" width="450"> -->
+<!-- <img src="images/process-02.jpg" alt="Assembly" width="450"> -->
 
 ## 4. Problems, failed attempts and solutions
 
@@ -50,7 +50,7 @@ Every attempt that didn't work and what I changed for the next one.
 - Solution: TODO
 - Files: `files/project-v1.*`
 
-<!-- ![Attempt 1](images/fail-01.jpg) -->
+<!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="450"> -->
 
 ### Attempt 2
 
@@ -59,7 +59,7 @@ Every attempt that didn't work and what I changed for the next one.
 - Solution: TODO
 - Files: `files/project-v2.*`
 
-<!-- ![Attempt 2](images/fail-02.jpg) -->
+<!-- <img src="images/fail-02.jpg" alt="Attempt 2" width="450"> -->
 
 ## 5. What I learned
 
@@ -71,7 +71,7 @@ Knowledge and skills I gained during the process.
 
 ### Final result
 
-<!-- ![Final result](images/final-01.jpg) -->
+<!-- <img src="images/final-01.jpg" alt="Final result" width="450"> -->
 
 Quality check:
 
