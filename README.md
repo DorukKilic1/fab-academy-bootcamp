@@ -1,6 +1,6 @@
-# Fab Academy Bootcamp — Doruk Kılıç
+# Bootcamp Documentation — Doruk Kılıç
 
-Documentation of my Fab Academy bootcamp assignments: what I designed, how I made it, what went wrong, and the final result.
+Documentation of the projects I created during the Fab Academy bootcamp; what I designed, how I made it, my fails and the final product.
 
 ## Assignments
 
@@ -9,7 +9,7 @@ Documentation of my Fab Academy bootcamp assignments: what I designed, how I mad
 | 01 | [Cube](01-box/) | In progress |
 | 02 | TBA | Not started |
 
-## How each assignment is documented
+## How each assignment is documented:
 
 Every project has its own numbered folder (`01-box`, `02-…`, `03-…`), all with the same layout:
 
