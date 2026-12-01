@@ -6,7 +6,7 @@ Every section below should have photos or screenshots from the process — not o
 
 ## 1. Purpose and design decisions
 
-What the project is for, its size, and why I designed it this way.
+What the project is for, its size and why I designed it this way.
 
 - Purpose: TODO
 - Dimensions: TODO (inner / outer, mm)
@@ -41,7 +41,7 @@ How I made it, with photos of me doing it.
 
 ## 4. Problems, failed attempts and solutions
 
-Every attempt that didn't work, and what I changed for the next one.
+Every attempt that didn't work and what I changed for the next one.
 
 ### Attempt 1
 
