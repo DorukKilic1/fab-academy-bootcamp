@@ -53,7 +53,11 @@ TODO
 
 ## 6. Final result and future improvements
 
-<!-- ![Finished board](images/final-01.jpg) -->
+![Front of the board](images/final-01.jpg)
+
+![Back of the board](images/final-02.jpg)
+
+<!-- ![](images/final-03.jpg) -->
 
 ### What I would improve
 
