@@ -73,7 +73,7 @@ The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/do
 
 ### Final result
 
-<!-- <img src="images/final-01.jpg" alt="Final cube" width="300" height="224"> -->
+<img src="images/final-01.jpg" alt="Printed cube" width="300" height="224"> <img src="images/final-02.jpg" alt="Printed cube with the lid on" width="300" height="224">
 
 Quality check:
 
