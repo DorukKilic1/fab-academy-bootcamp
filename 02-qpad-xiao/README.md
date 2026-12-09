@@ -29,7 +29,7 @@ Touch pad pins: Q0 = D10, Q1 = D9, Q2 = D8, Q3 = D1, Q4 = D7, Q5 = D0
 
 TODO
 
-<!-- <img src="images/process-01.jpg" alt="Soldering" width="450"> -->
+<!-- <img src="images/process-01.jpg" alt="Soldering" width="300"> -->
 
 ### 3.2 Programming
 
@@ -45,7 +45,7 @@ TODO
 - Why: TODO
 - Solution: TODO
 
-<!-- <img src="images/fail-01.jpg" alt="Problem" width="450"> -->
+<!-- <img src="images/fail-01.jpg" alt="Problem" width="300"> -->
 
 ## 5. What I learned
 
@@ -53,17 +53,17 @@ TODO
 
 ## 6. Final result and future improvements
 
-<img src="images/final-01.jpg" alt="Front of the board" width="450">
+<img src="images/final-01.jpg" alt="Front of the board" width="300">
 
-<img src="images/final-02.jpg" alt="Back of the board" width="450">
-
-
-
-https://github.com/user-attachments/assets/ffa0a24a-ac14-4b5e-9fab-c785f5294636
+<img src="images/final-02.jpg" alt="Back of the board" width="300">
 
 
 
-<!-- <img src="images/final-03.jpg" width="450"> -->
+<video src="https://github.com/user-attachments/assets/ffa0a24a-ac14-4b5e-9fab-c785f5294636" width="300" controls></video>
+
+
+
+<!-- <img src="images/final-03.jpg" width="300"> -->
 
 ### What I would improve
 
@@ -74,4 +74,4 @@ https://github.com/user-attachments/assets/ffa0a24a-ac14-4b5e-9fab-c785f5294636
 | File | Description |
 |---|---|
 | [Original QPAD.XIAO repo](https://forge.cba.mit.edu/quentin.bolsee/qpad-xiao) | Board design files |
-| TODO | My code |
+| [QPAD_Snake_ESP32C6.bin](files/QPAD_Snake_ESP32C6.bin) | My code |
