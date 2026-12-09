@@ -35,7 +35,7 @@ TODO
 
 TODO
 
-<!-- <img src="images/process-02.jpg" alt="First code running" width="450"> -->
+<img src="images/process-02.jpg" alt="Snake start screen" width="300"> <img src="images/process-03.jpg" alt="Snake game running" width="300">
 
 ## 4. Problems, failed attempts and solutions
 
@@ -56,6 +56,12 @@ TODO
 <img src="images/final-01.jpg" alt="Front of the board" width="450">
 
 <img src="images/final-02.jpg" alt="Back of the board" width="450">
+
+
+
+https://github.com/user-attachments/assets/ffa0a24a-ac14-4b5e-9fab-c785f5294636
+
+
 
 <!-- <img src="images/final-03.jpg" width="450"> -->
 
