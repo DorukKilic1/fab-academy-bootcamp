@@ -53,9 +53,9 @@ TODO
 
 ## 6. Final result and future improvements
 
-<img src="images/final-01.jpg" alt="Front of the board" width="300">
+<img src="images/final-01.jpg" alt="Front of the board" width="300"> <img src="images/final-02.jpg" alt="Back of the board" width="300">
 
-<img src="images/final-02.jpg" alt="Back of the board" width="300">
+
 
 
 
