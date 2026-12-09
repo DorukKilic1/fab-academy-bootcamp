@@ -29,13 +29,13 @@ Touch pad pins: Q0 = D10, Q1 = D9, Q2 = D8, Q3 = D1, Q4 = D7, Q5 = D0
 
 TODO
 
-<!-- <img src="images/process-01.jpg" alt="Soldering" width="300"> -->
+<!-- <img src="images/process-01.jpg" alt="Soldering" width="300" height="224"> -->
 
 ### 3.2 Programming
 
 TODO
 
-<img src="images/process-02.jpg" alt="Snake start screen" width="300"> <img src="images/process-03.jpg" alt="Snake game running" width="300">
+<img src="images/process-02.jpg" alt="Snake start screen" width="300" height="224"> <img src="images/process-03.jpg" alt="Snake game running" width="300" height="224">
 
 ## 4. Problems, failed attempts and solutions
 
@@ -45,7 +45,7 @@ TODO
 - Why: TODO
 - Solution: TODO
 
-<!-- <img src="images/fail-01.jpg" alt="Problem" width="300"> -->
+<!-- <img src="images/fail-01.jpg" alt="Problem" width="300" height="224"> -->
 
 ## 5. What I learned
 
@@ -53,25 +53,11 @@ TODO
 
 ## 6. Final result and future improvements
 
-<img src="images/final-01.jpg" alt="Front of the board" width="300"> <img src="images/final-02.jpg" alt="Back of the board" width="300">
+<img src="images/final-01.jpg" alt="Front of the board" width="300" height="224"> <img src="images/final-02.jpg" alt="Back of the board" width="300" height="224">
 
+https://github.com/user-attachments/assets/e911153c-c00b-4a30-927a-ca9615561db9
 
-
-
-
-
-
-
-
-https://github.com/user-attachments/assets/82829b48-b02f-4e15-80d1-884ab3de7a13
-
-
-
-
-
-
-
-<!-- <img src="images/final-03.jpg" width="300"> -->
+<!-- <img src="images/final-03.jpg" width="300" height="224"> -->
 
 ### What I would improve
 
