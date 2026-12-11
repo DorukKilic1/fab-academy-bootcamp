@@ -72,7 +72,7 @@ The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/do
 - CAD: Onshape version history
 
 
-<!-- <img src="images/fail-02.jpg" alt="Attempt 2" width="300" height="224"> -->
+<img src="images/fail-02.jpg" alt="Attempt 2" width="300" height="224">
 
 ### Attempt 3
 
@@ -81,7 +81,7 @@ The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/do
 - Solution: I changed the height lengths of the clips on the lid's design.
 - CAD: Onshape version history
 
-<!-- <img src="images/fail-03.jpg" alt="Attempt 3" width="300" height="224"> -->
+<img src="images/fail-03.jpg" alt="Attempt 3" width="300" height="224">
 
 ## 5. What I learned
 
