@@ -1,14 +1,14 @@
 # 01 Cube
 
-Status: in progress
+Status: Completed
 
-## 1. Purpose and design decisions
+## 1. Purpose and Design Decisions
 
 Our teacher gave us a cube and asked us to measure it and design the same one in Onshape. We will add electronics to it later in the bootcamp.
 
-- Purpose: TODO
-- Dimensions: TODO (outer size, wall thickness, lid size, mm)
-- Design decisions: TODO
+- Purpose: To make an exact copy of the cube on a 3D desing interface.
+- Dimensions: Cube Side Length: 67mm, Cube Height: 60mm, Side parts length: 2.13in, side parts height, 2.5mm etc.
+- Design decisions: I set dimensions to every sketch ı created so that it can be scaled proportionally
 
 <img src="images/process-01.jpg" alt="Measuring the reference cube with calipers" width="300" height="224">
 
@@ -47,9 +47,8 @@ The assembly in Onshape.
 
 ### 3.2 Fabrication
 
-The parts were 3D printed.
+The parts were 3D printed without any fails every time.
 
-<!-- <img src="images/process-02.jpg" alt="Printing" width="300" height="224"> -->
 
 ## 4. Problems, failed attempts and solutions
 
@@ -62,12 +61,18 @@ The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/do
 - Solution: Remeasure and redisgn
 - CAD: Onshape version history
 
+
+<!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224"> -->
+
 ### Attempt 2
 
 - What happened: I couldnt make the lid of the cube fir the box maning the clips of their sides didint matchj.
 - Why: I think it was caused because of the lengths of the clips on their sides
 - Solution: Change the lenghts of the clips for both the designs
 - CAD: Onshape version history
+
+
+<!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224"> -->
 
 ### Attempt 3
 
