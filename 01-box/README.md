@@ -18,11 +18,9 @@ Measuring The Cube
 
 | Item | Details |
 |---|---|
-| Design software | Onshape |
-| Measuring | Digital calipers |
-| Machine | 3D printer (TODO model) |
-| Material | TODO (e.g. PLA) |
-| Print settings | TODO (layer height, infill, supports) |
+| 3D Design | Onshape |
+| Measuring | Digital Ruler |
+| Display | 96 in Oled |
 
 ## 3. Design and fabrication process
 
@@ -30,25 +28,26 @@ Measuring The Cube
 
 Onshape document: [Boot_Camp](https://cad.onshape.com/documents/700f41f7613bf712f36756ad/w/e2282bd356010de22d5f78ab/e/9e11097cf8adf3d62f581004)
 
-I split the design into separate parts and put them together in an assembly:
+I first measuered all the parts of the example cube.
+Then I started designing each part 1 by 1 on different part studios.
+I picked to do multiple part studios so I could later create an assembly of the parts and check if I did it correctly with matte connectors.
 
 | Part (Onshape tab) | What it is |
 |---|---|
-| Box | Main body with the side openings and bottom |
-| Side parts (5 of them) | Side panels with magnet holes |
-| Lid Of Box | Top cap with magnet holes and an opening for a screen |
-| lid of lid | Small cover that sits on the lid around the screen opening |
-| Assembly 1 | All parts put together |
+| Box | Main Body Of the Cube |
+| Side parts (5 of them) | Side Panels Of The Cube |
+| Lid Of Box | Top Cap Of The Box and An Hole For The Screen |
+| lid of lid | The Part That is on The Lid Above The Screen Hole |
+| Assembly 1 | An Assembly For Checking If an Part Fits |
 
 <img src="images/design-01.png" alt="Final assembly in Onshape" width="300" height="224">
 
 The assembly in Onshape.
 
-TODO: how I modelled it. All the parts are in the Onshape link above.
 
 ### 3.2 Fabrication
 
-The parts were 3D printed. TODO
+The parts were 3D printed.
 
 <!-- <img src="images/process-02.jpg" alt="Printing" width="300" height="224"> -->
 
@@ -58,16 +57,18 @@ The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/do
 
 ### Attempt 1
 
-- What happened: TODO
-- Why: TODO
-- Solution: TODO
+- What happened: I measured the magnet holes height wrong which caused the magnets to overflow the design.
+- Why: I measured wrong
+- Solution: Remeasure and redisgn
 - CAD: Onshape version history
 
 <!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224"> -->
 
 ## 5. What I learned
 
-- TODO
+- How to design better
+- How to make an parametric desing
+- How to document better
 
 ## 6. Final result and future improvements
 
@@ -77,13 +78,13 @@ The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/do
 
 Quality check:
 
-- [ ] Printed cube matches the original cube
-- [ ] Side panels and lid fit
-- [ ] Magnets and screen opening line up
+- [✅] Printed Cube Matches The Original cube
+- [✅] All Parts Fit
+- [✅] Magnets Line Up
 
 ### What I would improve
 
-- TODO
+- The Design Of The Screen Part and The sides to make them more accurate to the original design.
 - Next step: adding electronics
 
 ## Files
