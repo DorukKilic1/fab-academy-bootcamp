@@ -6,7 +6,7 @@ Documentation of the projects I created during the Fab Academy bootcamp; what I 
 
 | # | Assignment | Status |
 |---|---|---|
-| 01 | [Cube](01-box/) | In progress |
+| 01 | [Cube](01-box/) | Finished |
 | 02 | [QPAD.XIAO](02-qpad-xiao/) | In progress |
 
 ## How each assignment is documented:
