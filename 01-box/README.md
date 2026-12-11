@@ -6,9 +6,9 @@ Status: Completed
 
 Our teacher gave us a cube and asked us to measure it and design the same one in Onshape. We will add electronics to it later in the bootcamp.
 
-- Purpose: To make an exact copy of the cube on a 3D desing interface.
+- Purpose: To make an exact copy of the cube on a 3D design interface.
 - Dimensions: Cube Side Length: 67mm, Cube Height: 60mm, Side parts length: 2.13in, side parts height, 2.5mm etc.
-- Design decisions: I set dimensions to every sketch ı created so that it can be scaled proportionally
+- Design decisions: I set dimensions to every sketch I created so that it can be scaled proportionally
 
 <img src="images/process-01.jpg" alt="Measuring the reference cube with calipers" width="300" height="224">
 
@@ -28,9 +28,9 @@ Measuring The Cube
 
 Onshape document: [Boot_Camp](https://cad.onshape.com/documents/700f41f7613bf712f36756ad/w/e2282bd356010de22d5f78ab/e/9e11097cf8adf3d62f581004)
 
-I first measuered all the parts of the example cube.
+I first measured all the parts of the example cube.
 Then I started designing each part 1 by 1 on different part studios.
-I picked to do multiple part studios so I could later create an assembly of the parts and check if I did it correctly with matte connectors.
+I picked to do multiple part studios so I could later create an assembly of the parts and check if I did it correctly with mate connectors.
 
 | Part (Onshape tab) | What it is |
 |---|---|
@@ -58,35 +58,35 @@ The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/do
 
 - What happened: I measured the magnet holes height wrong which caused the magnets to overflow the design.
 - Why: I measured wrong
-- Solution: Remeasure and redisgn
+- Solution: Remeasure and redesign
 - CAD: Onshape version history
 
 
-<!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224"> -->
+<img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224">
 
 ### Attempt 2
 
-- What happened: I couldnt make the lid of the cube fir the box maning the clips of their sides didint matchj.
+- What happened: I couldn't make the lid of the cube fit the box meaning the clips of their sides didn't match.
 - Why: I think it was caused because of the lengths of the clips on their sides
-- Solution: Change the lenghts of the clips for both the designs
+- Solution: Change the lengths of the clips for both the designs
 - CAD: Onshape version history
 
 
-<!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224"> -->
+<!-- <img src="images/fail-02.jpg" alt="Attempt 2" width="300" height="224"> -->
 
 ### Attempt 3
 
-- What happened: The clips that are on the sides of the lid and cube still didint fit.
+- What happened: The clips that are on the sides of the lid and cube still didn't fit.
 - Why: I think it was caused because of the height length of the clips on the lids design 
 - Solution: I changed the height lengths of the clips on the lids design.
 - CAD: Onshape version history
 
-<!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224"> -->
+<!-- <img src="images/fail-03.jpg" alt="Attempt 3" width="300" height="224"> -->
 
 ## 5. What I learned
 
 - How to design better
-- How to make an parametric desing
+- How to make an parametric design
 - How to document better
 
 ## 6. Final result and future improvements
