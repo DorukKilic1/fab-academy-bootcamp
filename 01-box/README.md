@@ -62,6 +62,20 @@ The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/do
 - Solution: Remeasure and redisgn
 - CAD: Onshape version history
 
+### Attempt 2
+
+- What happened: I couldnt make the lid of the cube fir the box maning the clips of their sides didint matchj.
+- Why: I think it was caused because of the lengths of the clips on their sides
+- Solution: Change the lenghts of the clips for both the designs
+- CAD: Onshape version history
+
+### Attempt 3
+
+- What happened: The clips that are on the sides of the lid and cube still didint fit.
+- Why: I think it was caused because of the height length of the clips on the lids design 
+- Solution: I changed the height lengths of the clips on the lids design.
+- CAD: Onshape version history
+
 <!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224"> -->
 
 ## 5. What I learned
