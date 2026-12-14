@@ -7,7 +7,7 @@ Status: Completed
 Our teacher gave us a cube and asked us to measure it and design the same one in Onshape. We will add electronics to it later in the bootcamp.
 
 - Purpose: To make an exact copy of the cube on a 3D design interface.
-- Dimensions: Cube Side Length: 67mm, Cube Height: 60mm, Side parts length: 2.13in, side parts height: 2.5mm etc.
+- Dimensions: Cube Side Length: 67mm, Cube Height: 60mm, Side parts length: 54.1mm, side parts height: 2.5mm etc.
 - Design decisions: I set dimensions to every sketch I created so that it can be scaled proportionally
 
 <img src="images/process-01.jpg" alt="Measuring the reference cube with calipers" width="300" height="224">
