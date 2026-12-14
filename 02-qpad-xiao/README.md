@@ -56,8 +56,6 @@ I vibe coded with Claude. I gave it prompts to code a file for a short Snake gam
 
 https://github.com/user-attachments/assets/e911153c-c00b-4a30-927a-ca9615561db9
 
-<!-- <img src="images/final-03.jpg" width="300" height="224"> -->
-
 ### What I would improve
 
 I would shorten the jumper cables so that it looks better. I would also add a stand for the screen to be on so that it is secured in place.
