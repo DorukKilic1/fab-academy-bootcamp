@@ -49,6 +49,10 @@ The assembly in Onshape.
 
 The parts were 3D printed without any fails every time.
 
+<img src="images/process-02.jpg" alt="Printing the cube on the 3D printer" width="300" height="224">
+
+Printing
+
 
 ## 4. Problems, failed attempts and solutions
 
