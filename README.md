@@ -16,7 +16,7 @@ Every project has its own numbered folder (`01-box`, `02-…`, `03-…`), all wi
 ```
 01-box/
 ├── README.md   ← the write-up (6 sections, below)
-├── files/      ← design files (CAD, DXF/SVG for cutting, machine settings)
+├── files/      ← design files (3MF exports, code)
 └── images/     ← photos and screenshots
 ```
 
@@ -29,7 +29,7 @@ Each write-up covers:
 5. What I learned
 6. Final result and future improvements
 
-- **Fails stay in the repo.** Each failed attempt keeps its files and photos, plus what went wrong and what I changed.
+- **Fails stay in the repo.** Each failed attempt has a picture, plus what went wrong and what I changed.
 - **Image names:** `design-01.png`, `process-01.jpg`, `fail-01.jpg`, `final-01.jpg` … so they sort in order.
-- **New project:** copy [`_template/README.md`](_template/README.md) into a new folder like `02-project-name/`. Add `files/` and `images/` folders and a row to the table above.
-- **File versions:** `box-v1.dxf`, `box-v2.dxf` … `box-final.dxf` (use each project's own name).
+- **New project:** copy [`_template/README.md`](_template/README.md) into a new folder like `03-project-name/`. Add `files/` and `images/` folders and a row to the table above.
+- **File names:** design files are named after their part, like `Box.3mf` or `Lid Of Box.3mf`.
