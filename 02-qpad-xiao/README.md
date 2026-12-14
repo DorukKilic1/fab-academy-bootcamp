@@ -6,7 +6,7 @@ This is the project where I learned soldering and electronics by building a QPAD
 
 ## 1. Purpose and design decisions
 
-QPAD.XIAO is a small board designed by Quentin Bolsee at MIT. It has a Seeed XIAO microcontroller, an OLED screen and multiple touch pads. I solgered the Hisar version.
+QPAD XIAO is a small board designed by Quentin Bolsee at MIT. It has a Seeed XIAO microcontroller, an OLED screen and multiple touch pads. I solgered the Hisar version.
 
 - Purpose: To Learn Soldering and Electronics.
 - Original design: [quentin.bolsee/qpad-xiao](https://forge.cba.mit.edu/quentin.bolsee/qpad-xiao)
@@ -19,8 +19,6 @@ QPAD.XIAO is a small board designed by Quentin Bolsee at MIT. It has a Seeed XIA
 | OLED 0,96 | The Board|
 | Jumper Cables | TODO |
 | Software | TODO |
-
-Touch pad pins: Q0 = D10, Q1 = D9, Q2 = D8, Q3 = D1, Q4 = D7, Q5 = D0
 
 ## 3. Design and fabrication process
 
