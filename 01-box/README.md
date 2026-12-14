@@ -4,7 +4,7 @@ Status: Finished.
 
 ## 1. Purpose and Design Decisions
 
-Our teacher gave us a cube and asked us to measure it and design the same one in Onshape. We will add electronics to it later in the bootcamp.
+Our teacher gave us a cube, asked us to measure it and design the same one in Onshape. We will add electronics to it later in the bootcamp.
 
 - Purpose: To make an exact copy of the cube on a 3D design interface.
 - Dimensions: Cube Side Length: 67mm, Cube Height: 60mm, Side parts length: 54.1mm, side parts height: 2.5mm etc.
