@@ -1,6 +1,6 @@
-# Box — images
+# Cube images
 
-- `design-XX.png` — screenshots of the design
-- `process-XX.jpg` — photos of me making it
-- `fail-XX.jpg` — failed attempts
-- `final-XX.jpg` — the finished box
+- `design-XX.png`: screenshots of the design
+- `process-XX.jpg`: photos of me making it
+- `fail-XX.jpg`: failed attempts
+- `final-XX.jpg`: the finished cube
