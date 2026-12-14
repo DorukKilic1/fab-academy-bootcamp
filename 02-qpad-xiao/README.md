@@ -28,8 +28,8 @@ I watched how the tutorial did the soldering and copied it. I soldered the board
 
 ### 3.2 Programming
 
-I thought about what I could make the board do and the screen to show. I decided on making the board play the snake game and have the board for its controls.
-I vibe coded with Claude. I gave it prompts to make it code a file to make a short snake game and have a spinning image if the user wins.
+I thought about what I could make the board do and what the screen could show. I decided to make the board play the Snake game and use the board as its controls.
+I vibe coded with Claude. I gave it prompts to code a file for a short Snake game that shows a spinning image if the user wins.
 
 <img src="images/process-02.jpg" alt="Snake start screen" width="300" height="224"> <img src="images/process-03.jpg" alt="Snake game running" width="300" height="224">
 
@@ -41,13 +41,10 @@ I vibe coded with Claude. I gave it prompts to make it code a file to make a sho
 - Why: I found out it was caused by the screen used in the example and the one given to us had differing pin slots which caused it to dysfunction because it was in the wrong place.
 - Solution: I used the copper wire and the soldering tools to desolder the pins. After that I used jumper cables to solder the pins to the correct locations on the display.
 
-<!-- <img src="images/fail-01.jpg" alt="Problem" width="300" height="224"> -->
-
 ## 5. What I learned
 
 - How to solder
 - How to desolder
-- How to document better
 - How to connect electronics
 - The purpose of some electronics
 - What would cause a short circuit
