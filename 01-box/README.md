@@ -111,5 +111,9 @@ Quality check:
 | File | Description |
 |---|---|
 | [Onshape document](https://cad.onshape.com/documents/700f41f7613bf712f36756ad/w/e2282bd356010de22d5f78ab/e/9e11097cf8adf3d62f581004) | CAD model (all parts and the assembly) |
+| [Side parts 5 of them.3mf](files/Side%20parts%205%20of%20them.3mf) | Side parts Part Studio (3MF) |
+| [Box.3mf](files/Box.3mf) | Box Part Studio (3MF) |
+| [Lid Of Box.3mf](files/Lid%20Of%20Box.3mf) | Lid Of Box Part Studio (3MF) |
+| [lid of lid.3mf](files/lid%20of%20lid.3mf) | lid of lid Part Studio (3MF) |
 | `images/design-01.png` | Screenshot of the assembly |
 | `images/process-01.jpg` | Measuring the cube |
