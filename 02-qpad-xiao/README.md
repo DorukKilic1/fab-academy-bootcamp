@@ -18,7 +18,7 @@ QPAD XIAO is a small board designed by Quentin Bolsee at MIT. It has a Seeed XIA
 | QPAD XIAO board (Hisar version) | The board that all the parts are soldered onto |
 | Seeed XIAO ESP32-C6 | The microcontroller that runs the code |
 | OLED 0.96 | The screen that shows the game |
-| Jumper Cables | To connect the screens pins to the board |
+| Jumper Cables | To connect the screen's pins to the board |
 
 ## 3. Design and fabrication process
 
