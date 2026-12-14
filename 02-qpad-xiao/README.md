@@ -15,10 +15,11 @@ QPAD XIAO is a small board designed by Quentin Bolsee at MIT. It has a Seeed XIA
 
 | Item | Details |
 |---|---|
-|Seeed XIAO ESP32-C6 |
-| OLED 0.96 | The Board|
-| Jumper Cables | TODO |
-| Software | TODO |
+| QPAD XIAO board (Hisar version) | The board that all the parts are soldered onto |
+| Seeed XIAO ESP32-C6 | The microcontroller that runs the code |
+| OLED 0.96 | The screen that shows the game |
+| Jumper Cables | Used to connect the screen pins to the correct spots |
+| Software | Claude, to write the code for the Snake game |
 
 ## 3. Design and fabrication process
 
@@ -38,7 +39,7 @@ I vibe coded with Claude. I gave it prompts to code a file for a short Snake gam
 ### Attempt 1
 
 - What happened: The screen didn't work.
-- Why: I found out it was caused by the screen used in the example and the one given to us had differing pin slots which caused it to dysfunction because it was in the wrong place.
+- Why: I found out that the screen used in the guide and the one given to us had different pin slots. This meant that the pins I soldered were in the wrong spots, which caused the display to not work.
 - Solution: I used the copper wire and the soldering tools to desolder the pins. After that I used jumper cables to solder the pins to the correct locations on the display.
 
 ## 5. What I learned
