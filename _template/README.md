@@ -22,7 +22,7 @@ What the project is for, its size and why I designed it this way.
 | Machine | TODO |
 | Material | TODO (type and measured thickness) |
 | Machine settings | TODO (power / speed / passes) |
-| Other tools | TODO (calipers, sandpaper…) |
+| Other tools | TODO (digital ruler, sandpaper) |
 
 ## 3. Design and fabrication process
 
@@ -76,7 +76,7 @@ Knowledge and skills I gained during the process.
 Quality check:
 
 - [ ] TODO: what "top quality" means for this project
-- [ ] Final dimensions match the design (measured with calipers)
+- [ ] Final dimensions match the design (measured with a digital ruler)
 
 ### What I would improve
 
