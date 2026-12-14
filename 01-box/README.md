@@ -1,6 +1,6 @@
 # 01 Cube
 
-Status: Completed
+Status: Finished.
 
 ## 1. Purpose and Design Decisions
 
@@ -8,9 +8,9 @@ Our teacher gave us a cube and asked us to measure it and design the same one in
 
 - Purpose: To make an exact copy of the cube on a 3D design interface.
 - Dimensions: Cube Side Length: 67mm, Cube Height: 60mm, Side parts length: 54.1mm, side parts height: 2.5mm etc.
-- Design decisions: I set dimensions to every sketch I created so that it can be scaled proportionally
+- Design decisions: I added dimensions to every sketch I created so that it can be scaled proportionally.
 
-<img src="images/process-01.jpg" alt="Measuring the reference cube with calipers" width="300" height="224">
+<img src="images/process-01.jpg" alt="Measuring the reference cube with a digital ruler" width="300" height="224">
 
 Measuring The Cube
 
@@ -29,8 +29,8 @@ Measuring The Cube
 Onshape document: [Boot_Camp](https://cad.onshape.com/documents/700f41f7613bf712f36756ad/w/e2282bd356010de22d5f78ab/e/9e11097cf8adf3d62f581004)
 
 I first measured all the parts of the example cube.
-Then I started designing each part 1 by 1 on different part studios.
-I picked to do multiple part studios so I could later create an assembly of the parts and check if I did it correctly with mate connectors.
+Then I started designing each part one by one in different Part Studios.
+I chose to use multiple Part Studios so I could later create an assembly of the parts and check if I did it correctly with mate connectors.
 
 | Part (Onshape tab) | What it is |
 |---|---|
@@ -52,12 +52,12 @@ The parts were 3D printed without any fails every time.
 
 ## 4. Problems, failed attempts and solutions
 
-The CAD for each attempt is in the [Onshape document](https://cad.onshape.com/documents/700f41f7613bf712f36756ad/w/e2282bd356010de22d5f78ab/e/9e11097cf8adf3d62f581004) version history. The images here are from the Onshape history.
+The images here are from the [Onshape document](https://cad.onshape.com/documents/700f41f7613bf712f36756ad/w/e2282bd356010de22d5f78ab/e/9e11097cf8adf3d62f581004)'s version history.
 
 ### Attempt 1
 
 - What happened: I measured the magnet holes height wrong which caused the magnets to overflow the design.
-- Why: I measured wrong
+- Why: I measured it wrong.
 - Solution: Remeasure and redesign
 - CAD: Onshape version history
 
