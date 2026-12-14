@@ -1,6 +1,6 @@
-# Bootcamp Documentation — Doruk Kılıç
+# Bootcamp Documentation by Doruk Kılıç
 
-Documentation of the projects I created during the Fab Academy bootcamp; what I designed, how I made it, my fails and the final product.
+Documentation of the projects I created during the Fab Academy bootcamp: what I designed, how I made it, my fails and the final product.
 
 ## Assignments
 
