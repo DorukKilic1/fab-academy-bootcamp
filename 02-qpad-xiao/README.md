@@ -18,18 +18,17 @@ QPAD XIAO is a small board designed by Quentin Bolsee at MIT. It has a Seeed XIA
 | QPAD XIAO board (Hisar version) | The board that all the parts are soldered onto |
 | Seeed XIAO ESP32-C6 | The microcontroller that runs the code |
 | OLED 0.96 | The screen that shows the game |
-| Jumper Cables | Used to connect the screen pins to the correct spots |
-| Software | Claude, to write the code for the Snake game |
+| Jumper Cables | To connect the screens pins to the board |
 
 ## 3. Design and fabrication process
 
 ### 3.1 Soldering
-I first watched the guide for soldering on https://pub.cba.mit.edu/quentin.bolsee/qpad-page/soldering/.
+I first watched the guide for soldering the board on https://pub.cba.mit.edu/quentin.bolsee/qpad-page/soldering/.
 I watched how the tutorial did the soldering and copied it. I soldered the board and the pins successfully.
 
 ### 3.2 Programming
 
-I thought about what I could make the board do and what the screen could show. I decided to make the board play the Snake game and use the board as its controls.
+I thought about what I could make the board do and what the screen could show. I decided to make the board play the Snake game and use it for its controls.
 I vibe coded with Claude. I gave it prompts to code a file for a short Snake game that shows a spinning image if the user wins.
 
 <img src="images/process-02.jpg" alt="Snake start screen" width="300" height="224"> <img src="images/process-03.jpg" alt="Snake game running" width="300" height="224">
@@ -39,7 +38,7 @@ I vibe coded with Claude. I gave it prompts to code a file for a short Snake gam
 ### Attempt 1
 
 - What happened: The screen didn't work.
-- Why: I found out that the screen used in the guide and the one given to us had different pin slots. This meant that the pins I soldered were in the wrong spots, which caused the display to not work.
+- Why: I found out that the screen used in the guide and the one given to us had different pin slots. This meant that the pins I soldered were in the wrong spots which caused the display to not work.
 - Solution: I used the copper wire and the soldering tools to desolder the pins. After that I used jumper cables to solder the pins to the correct locations on the display.
 
 ## 5. What I learned
