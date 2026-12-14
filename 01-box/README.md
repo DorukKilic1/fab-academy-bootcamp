@@ -115,5 +115,3 @@ Quality check:
 | [Box.3mf](files/Box.3mf) | Box Part Studio (3MF) |
 | [Lid Of Box.3mf](files/Lid%20Of%20Box.3mf) | Lid Of Box Part Studio (3MF) |
 | [lid of lid.3mf](files/lid%20of%20lid.3mf) | lid of lid Part Studio (3MF) |
-| `images/design-01.png` | Screenshot of the assembly |
-| `images/process-01.jpg` | Measuring the cube |
