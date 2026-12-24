@@ -21,17 +21,17 @@ This project was an addition to the first project. I had to learn how to design 
 | Testing | Multimeter |
 | PCB Design | KiCad |
 | Modifying the SVG File | Inkscape |
-| Printing Software | Mods Project and Roland Software |
+| Printing Software | Mods Project and Roland |
 
 ### Parts on the PCB
 
 | Part | Amount | Details |
 |---|---|---|
-| Seeed XIAO ESP32-S3 | 1 | The microcontroller, it plugs into the sockets |
-| 1x7 Male Pin Header (2.54mm) | 2 | Soldered onto the XIAO |
-| 1x3 Female Pin Socket (2.54mm, SMD) | 2 | The XIAO plugs into these |
-| 1x4 Female Pin Socket (2.54mm, SMD) | 4 | 2 for the XIAO, J1 for the OLED and J2 for the touch sides |
-| 0 Ohm Resistor (1206) | 1 | JP1, a bridge so the GND and 3V3 traces don't cross |
+| Seeed XIAO ESP32-S3 | 1 | The microcontroller |
+| 1x7 Male Pin Header | 2 | Soldered onto the XIAO |
+| 1x3 Female Pin Socket | 2 | To plug in electronics |
+| 1x4 Female Pin Socket | 4 | To plug in electronics |
+| 0 Ohm Resistor | 1 | It stops the GND and 3V3 traces from crossing  |
 
 ## 3. Design and fabrication process
 
@@ -76,9 +76,9 @@ Every attempt that didn't work and what I changed for the next one.
 
 ### Attempt 1
 
-- What happened: TODO
-- Why: TODO
-- Solution: TODO
+- What happened: I missed some of the settings ı shpulve changed on mods.
+- Why: I thought they were set.
+- Solution: I reuploaded the file to mods and remade the rml file this time with correct settings.
 - Files: [DDfcu-v1.rml](files/DDfcu-v1.rml) and [DDEdgeCut-v1.rml](files/DDEdgeCut-v1.rml)
 
 <!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224"> -->
@@ -99,8 +99,10 @@ My PCB (Soldered)
 
 Quality check:
 
-- [ ] TODO: what "top quality" means for this project
-- [ ] Final dimensions match the design (measured with a digital ruler)
+- [ ] It doesnt short circuit
+- [ ] The board fits the cube
+- [ ] The screen works
+- [ ] The controls work
 
 ### What I would improve
 
