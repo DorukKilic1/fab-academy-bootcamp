@@ -31,7 +31,7 @@ This project was an addition to the first project. I had to learn how to design 
 | 1x7 Male Pin Header | 2 | Soldered onto the XIAO |
 | 1x3 Female Pin Socket | 2 | To plug in electronics |
 | 1x4 Female Pin Socket | 4 | To plug in electronics |
-| 0 Ohm Resistor | 1 | It stops the GND and 3V3 traces from crossing  |
+| 0 Ohm Resistor | 1 | It stops the GND and 3V3 traces from touching |
 
 ## 3. Design and fabrication process
 
@@ -76,9 +76,9 @@ Every attempt that didn't work and what I changed for the next one.
 
 ### Attempt 1
 
-- What happened: I missed some of the settings ı shpulve changed on mods.
+- What happened: I missed some of the settings I should've changed on Mods.
 - Why: I thought they were set.
-- Solution: I reuploaded the file to mods and remade the rml file this time with correct settings.
+- Solution: I re-uploaded the file to Mods and made the RML file again with the correct settings.
 - Files: [DDfcu-v1.rml](files/DDfcu-v1.rml) and [DDEdgeCut-v1.rml](files/DDEdgeCut-v1.rml)
 
 <!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224"> -->
@@ -99,7 +99,7 @@ My PCB (Soldered)
 
 Quality check:
 
-- [ ] It doesnt short circuit
+- [ ] It doesn't short circuit
 - [ ] The board fits the cube
 - [ ] The screen works
 - [ ] The controls work
