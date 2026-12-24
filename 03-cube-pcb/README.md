@@ -5,11 +5,11 @@ Status: Finished.
 
 ## 1. Purpose and design decisions
 
-This project was an addition to the first project. I had to learn how to do pcb designs and use elctronics to make the cube able to play a snake game and use the sides of it as buttons. 
+This project was an addition to the first project. I had to learn how to design PCBs and use electronics so the cube could play a Snake game and use its sides as buttons.
 
-- Purpose: To learn how to design a pcb board, solger on it and use electronics with it. A snake game should be able to be played with controlling it from the cubes sides at the final design.
+- Purpose: To learn how to design a PCB, solder on it and use electronics with it. In the final design you should be able to play a Snake game by using the cube's sides as controls.
 - Dimensions: Board Length: 51mm, Board Width: 36mm, Cut Depth: 1.8mm, Trace Depth: 0.1mm
-- Key design decisions and why: I had to make sure that the board ı design would fit inside the cube.
+- Key design decisions and why: I had to make sure that the board I designed would fit inside the cube.
 
 <!-- <img src="images/design-01.png" alt="Sketch / first idea" width="300" height="224"> -->
 
@@ -17,11 +17,17 @@ This project was an addition to the first project. I had to learn how to do pcb 
 
 | Item | Details |
 |---|---|
-| Design software | TODO |
-| Machine | TODO |
-| Material | TODO (type and measured thickness) |
-| Machine settings | TODO (power / speed / passes) |
-| Other tools | TODO (digital ruler, sandpaper) |
+| PCB Printing Machine | Roland SRM-20 |
+| Testing | Multimeter |
+| PCB Design | KiCad |
+| Modifying the SVG File | Inkscape |
+| Printing Software | Mods Project and Roland Software |
+
+### Parts on the PCB
+
+| Part | Amount | Details |
+|---|---|---|
+| TODO | TODO | TODO |
 
 ## 3. Design and fabrication process
 
@@ -42,6 +48,14 @@ PCB printing
 https://github.com/user-attachments/assets/acd034b8-c9d8-41ff-bb1e-27a70104be8c
 
 PCB printing
+
+### 3.3 Mods Project settings
+
+TODO
+
+### 3.4 How to print a PCB
+
+TODO
 
 ## 4. Problems, failed attempts and solutions
 
