@@ -27,7 +27,11 @@ This project was an addition to the first project. I had to learn how to design 
 
 | Part | Amount | Details |
 |---|---|---|
-| TODO | TODO | TODO |
+| Seeed XIAO ESP32-S3 | 1 | The microcontroller, it plugs into the sockets |
+| 1x7 Male Pin Header (2.54mm) | 2 | Soldered onto the XIAO |
+| 1x3 Female Pin Socket (2.54mm, SMD) | 2 | The XIAO plugs into these |
+| 1x4 Female Pin Socket (2.54mm, SMD) | 4 | 2 for the XIAO, J1 for the OLED and J2 for the touch sides |
+| 0 Ohm Resistor (1206) | 1 | JP1, a bridge so the GND and 3V3 traces don't cross |
 
 ## 3. Design and fabrication process
 
@@ -58,14 +62,9 @@ PCB printing
 | Cut Depth | 0.1mm | 0.6mm |
 | Max Depth | 0.1mm | 1.8mm |
 | Offset Number | 1 | 1 |
-| Offset Stepover | 0.5 | 0.5 |
-| Direction | Climb | Climb |
-| Path Merge | 1 | 1 |
-| Path Order | Forward | Forward |
 | Speed | 4mm/s | 6mm/s |
 | Origin (x, y, z) | 0, 0, 0 | 0, 0, 0 |
 | Jog Height | 3mm | 3mm |
-| Home (x, y, z) | 0, 152.4, 60.5 | 0, 152.4, 60.5 |
 
 ### 3.4 How to print a PCB
 
