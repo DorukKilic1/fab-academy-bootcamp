@@ -51,7 +51,21 @@ PCB printing
 
 ### 3.3 Mods Project settings
 
-TODO
+| Setting | F.Cu | Edge Cuts |
+|---|---|---|
+| Program | Roland SRM-20 mill 2D PCB | Roland SRM-20 mill 2D PCB |
+| Tool Diameter | 0.4mm | 1mm |
+| Cut Depth | 0.1mm | 0.6mm |
+| Max Depth | 0.1mm | 1.8mm |
+| Offset Number | 1 | 1 |
+| Offset Stepover | 0.5 | 0.5 |
+| Direction | Climb | Climb |
+| Path Merge | 1 | 1 |
+| Path Order | Forward | Forward |
+| Speed | 4mm/s | 6mm/s |
+| Origin (x, y, z) | 0, 0, 0 | 0, 0, 0 |
+| Jog Height | 3mm | 3mm |
+| Home (x, y, z) | 0, 152.4, 60.5 | 0, 152.4, 60.5 |
 
 ### 3.4 How to print a PCB
 
