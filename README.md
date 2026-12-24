@@ -8,7 +8,7 @@ Documentation of the projects I created during the Fab Academy Bootcamp includin
 |---|---|---|
 | 01 | [Cube](01-box/) | Finished |
 | 02 | [QPAD.XIAO](02-qpad-xiao/) | Finished |
-| 03 | [Cube (PCB)](03-cube-pcb/) | In progress |
+| 03 | [Cube (PCB)](03-cube-pcb/) | Finished |
 
 ## How each assignment is documented
 
