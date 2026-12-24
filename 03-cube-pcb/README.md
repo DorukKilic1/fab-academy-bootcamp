@@ -7,9 +7,9 @@ Status: Finished.
 
 This project was an addition to the first project. I had to learn how to do pcb designs and use elctronics to make the cube able to play a snake game and use the sides of it as buttons. 
 
-- Purpose: TODO
+- Purpose: To learn how to design a pcb board, solger on it and use electronics with it. A snake game should be able to be played with controlling it from the cubes sides at the final design.
 - Dimensions: Board Length: 51mm, Board Width: 36mm, Cut Depth: 1.8mm, Trace Depth: 0.1mm
-- Key design decisions and why: TODO
+- Key design decisions and why: I had to make sure that the board ı design would fit inside the cube.
 
 <!-- <img src="images/design-01.png" alt="Sketch / first idea" width="300" height="224"> -->
 
