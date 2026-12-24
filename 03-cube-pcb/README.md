@@ -36,8 +36,13 @@ How I built the model, step by step, with screenshots.
 
 How I made it, with photos of me doing it.
 
-<!-- <img src="images/process-01.jpg" alt="Cutting" width="300" height="224"> -->
-<!-- <img src="images/process-02.jpg" alt="Assembly" width="300" height="224"> -->
+<img src="images/process-01.jpg" alt="Milling the PCB" width="300" height="224">
+
+PCB printing
+
+https://github.com/user-attachments/assets/acd034b8-c9d8-41ff-bb1e-27a70104be8c
+
+PCB printing
 
 ## 4. Problems, failed attempts and solutions
 
@@ -48,18 +53,9 @@ Every attempt that didn't work and what I changed for the next one.
 - What happened: TODO
 - Why: TODO
 - Solution: TODO
-- Files: `files/project-v1.*`
+- Files: [DDfcu-v1.rml](files/DDfcu-v1.rml) and [DDEdgeCut-v1.rml](files/DDEdgeCut-v1.rml)
 
 <!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224"> -->
-
-### Attempt 2
-
-- What happened: TODO
-- Why: TODO
-- Solution: TODO
-- Files: `files/project-v2.*`
-
-<!-- <img src="images/fail-02.jpg" alt="Attempt 2" width="300" height="224"> -->
 
 ## 5. What I learned
 
@@ -71,7 +67,9 @@ Knowledge and skills I gained during the process.
 
 ### Final result
 
-<!-- <img src="images/final-01.jpg" alt="Final result" width="300" height="224"> -->
+<img src="images/final-01.jpg" alt="The soldered PCB" width="300" height="224">
+
+My PCB (Soldered)
 
 Quality check:
 
@@ -86,4 +84,9 @@ Quality check:
 
 | File | Description |
 |---|---|
-| TODO | TODO |
+| [delete-F_Cu.svg](files/delete-F_Cu.svg) | SVG of the traces |
+| [delete-Edge_Cuts.svg](files/delete-Edge_Cuts.svg) | SVG of the board outline |
+| [DDfcu-v2.rml](files/DDfcu-v2.rml) | Milling file for the traces |
+| [DDEdgeCut-v2.rml](files/DDEdgeCut-v2.rml) | Milling file for cutting out the board |
+| [DDfcu-v1.rml](files/DDfcu-v1.rml) | Failed milling file for the traces (Attempt 1) |
+| [DDEdgeCut-v1.rml](files/DDEdgeCut-v1.rml) | Failed milling file for cutting out the board (Attempt 1) |
