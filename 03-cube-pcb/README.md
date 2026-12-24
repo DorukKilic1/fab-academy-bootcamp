@@ -32,6 +32,8 @@ This project was an addition to the first project. I had to learn how to design 
 | 1x3 Female Pin Socket | 2 | To plug in electronics |
 | 1x4 Female Pin Socket | 4 | To plug in electronics |
 | 0 Ohm Resistor | 1 | It stops the GND and 3V3 traces from touching |
+| LiPo Battery (3.7V) | 1 | Powers the cube without a cable |
+| Battery Switch | 1 | To turn the battery on and off |
 
 ## 3. Design and fabrication process
 
@@ -118,3 +120,4 @@ Quality check:
 | [DDEdgeCut-v2.rml](files/DDEdgeCut-v2.rml) | Milling file for cutting out the board |
 | [DDfcu-v1.rml](files/DDfcu-v1.rml) | Failed milling file for the traces (Attempt 1) |
 | [DDEdgeCut-v1.rml](files/DDEdgeCut-v1.rml) | Failed milling file for cutting out the board (Attempt 1) |
+| [snake_cube.ino](files/snake_cube.ino) | The Snake game code for the cube |
