@@ -6,3 +6,4 @@
 - `DDEdgeCut-v2.rml`: milling file for cutting out the board
 - `DDfcu-v1.rml`: failed milling file for the traces
 - `DDEdgeCut-v1.rml`: failed milling file for cutting out the board
+- `snake_cube.ino`: the Snake game code for the cube
