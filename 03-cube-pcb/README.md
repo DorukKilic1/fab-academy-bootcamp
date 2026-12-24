@@ -1,12 +1,11 @@
 # 03 Cube (PCB)
 
-Status: In progress.
+Status: Finished.
 
-Every section below should have photos or screenshots from the process — not only the final product.
 
 ## 1. Purpose and design decisions
 
-What the project is for, its size and why I designed it this way.
+This project was an addition to the first project. I had to learn how to do pcb designs and use elctronics to make the cube able to play a snake game and use the sides of it as buttons. 
 
 - Purpose: TODO
 - Dimensions: Board Length: 51mm, Board Width: 36mm, Cut Depth: 1.8mm, Trace Depth: 0.1mm
