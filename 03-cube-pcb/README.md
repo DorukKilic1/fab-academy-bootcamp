@@ -9,7 +9,7 @@ Every section below should have photos or screenshots from the process — not o
 What the project is for, its size and why I designed it this way.
 
 - Purpose: TODO
-- Dimensions: TODO (inner / outer, mm)
+- Dimensions: Board Length: 51mm, Board Width: 36mm, Cut Depth: 1.8mm, Trace Depth: 0.1mm
 - Key design decisions and why: TODO
 
 <!-- <img src="images/design-01.png" alt="Sketch / first idea" width="300" height="224"> -->
