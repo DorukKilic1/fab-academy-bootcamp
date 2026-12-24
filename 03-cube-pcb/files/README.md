@@ -1,3 +1,8 @@
 # Cube (PCB) design files
 
-The design files and code for this project will go here.
+- `delete-F_Cu.svg`: SVG of the traces
+- `delete-Edge_Cuts.svg`: SVG of the board outline
+- `DDfcu-v2.rml`: milling file for the traces
+- `DDEdgeCut-v2.rml`: milling file for cutting out the board
+- `DDfcu-v1.rml`: failed milling file for the traces
+- `DDEdgeCut-v1.rml`: failed milling file for cutting out the board
