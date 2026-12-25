@@ -51,6 +51,14 @@ After that I used my teacher Senanur's documentation to check which settings she
 
 I milled the PCB on the Roland SRM-20, traces first and then the outline. The first try failed because I forgot to change some of the settings, so I reopened Mods and fixed them.
 
+<img src="images/process-01.jpg" alt="Milling the PCB" width="300" height="224">
+
+PCB milling
+
+https://github.com/user-attachments/assets/acd034b8-c9d8-41ff-bb1e-27a70104be8c
+
+PCB milling
+
 My second try was successful and I started soldering the sockets onto the PCB.
 
 I soldered the pin headers onto the XIAO as well and started connecting each part.
@@ -60,14 +68,6 @@ The code was written by Claude.
 My board worked when I used USB for power, so I got a LiPo battery and soldered one of its cables to the XIAO and the other to a switch, so I can turn it off and the battery doesn't drain.
 
 I put all the cables inside the cube and ran the game again. It worked.
-
-<img src="images/process-01.jpg" alt="Milling the PCB" width="300" height="224">
-
-PCB milling
-
-https://github.com/user-attachments/assets/acd034b8-c9d8-41ff-bb1e-27a70104be8c
-
-PCB milling
 
 ### 3.3 Mods settings
 
