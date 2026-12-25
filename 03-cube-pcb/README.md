@@ -68,10 +68,6 @@ PCB printing
 | Origin (x, y, z) | 0, 0, 0 | 0, 0, 0 |
 | Jog Height | 3mm | 3mm |
 
-### 3.4 How to print a PCB
-
-
-
 ## 4. Problems, failed attempts and solutions
 
 Every attempt that didn't work and what I changed for the next one.
