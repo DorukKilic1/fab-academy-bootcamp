@@ -39,9 +39,20 @@ This project was an addition to the first project. I had to learn how to design 
 
 ### 3.1 Design
 
-How I built the model, step by step, with screenshots.
+I first used claude to tell me which electronic components ı am going to need.
+After that ı downloaded kicad and the faplab libarary for it.
+I opened kicad and used the fablab libaries symboçls to create a pcb schematics and a design from it.
+I opened the svg file on inkscape at used fit to frame to crop it.
+After that ı used my teacher senanur's documantation to check which settings she used on mods. projects and used them to get the rml file.
+I printed the pcb on the ronald machine but it failed because ive forgot to set some of the settings so i reopenned mods and fixed that.
+My next print was successfull and ı starterd solgering ports on the pcb.
+I solgered the xiao aswell and started connecting each part.
+The code was written by claude.
+My board worked successfully with an usb as a power source so I got an lipo battery and solgered one cable of it to the xiao and the other to a switch so that the battery doesnt drain.
+I put every cable inside the cube and ran the game again. It worked 
 
-<!-- <img src="images/design-02.png" alt="CAD model" width="300" height="224"> -->
+
+
 
 ### 3.2 Fabrication
 
@@ -122,6 +133,7 @@ Quality check:
 ### What I would improve
 
 - I would make the cables color coded so it's easier for me to know which cable does what.
+- I would shorten the cables so they fit better inside the cube.
 
 ## Files
 
