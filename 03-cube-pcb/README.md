@@ -57,13 +57,13 @@ PCB milling
 
 https://github.com/user-attachments/assets/acd034b8-c9d8-41ff-bb1e-27a70104be8c
 
-PCB milling
+PCB milling video
 
 My second try was successful and I started soldering the sockets onto the PCB.
 
 <img src="images/final-01.jpg" alt="The soldered PCB" width="300" height="224">
 
-My PCB (Soldered)
+Soldering the sockets
 
 I soldered the pin headers onto the XIAO as well and started connecting each part.
 
@@ -114,15 +114,15 @@ Knowledge and skills I gained during the process.
 
 <img src="images/final-02.jpg" alt="The final cube" width="300" height="224">
 
-Final Design
+The finished cube
 
 https://github.com/user-attachments/assets/c0f3a372-450a-44c8-9695-be461e866e74
 
-Starting the game
+The start screen
 
 https://github.com/user-attachments/assets/5e143bfd-69f1-49fa-a5a8-71a5132b69fc
 
-Playing Snake
+Controlling Snake by touch
 
 Quality check:
 
