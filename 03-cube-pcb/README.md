@@ -32,6 +32,8 @@ This project was an addition to the first project. I had to learn how to design 
 | 0 Ohm Resistor | 1 | It stops the GND and 3V3 traces from touching |
 | LiPo Battery (3.7V) | 1 | Powers the cube without a cable |
 | Battery Switch | 1 | To turn the battery on and off |
+| OLED 0.96 | 1 | The screen that shows the game |
+| Copper Tape | 4 | Goes behind each side to sense touch |
 
 ## 3. Design and fabrication process
 
@@ -42,6 +44,10 @@ I first used Claude to tell me which electronic components I was going to need.
 After that I downloaded KiCad and the Fab library for it.
 
 I opened KiCad and used the Fab library's symbols to create a PCB schematic and a design from it.
+
+<img src="images/design-01.png" alt="PCB design in KiCad" width="300" height="224">
+
+My PCB design in KiCad
 
 I opened the SVG file in Inkscape and used fit to frame to crop it.
 
