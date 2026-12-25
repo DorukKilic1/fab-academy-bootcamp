@@ -104,6 +104,18 @@ Knowledge and skills I gained during the process.
 
 My PCB (Soldered)
 
+<img src="images/final-02.jpg" alt="The final cube" width="300" height="224">
+
+Final Design
+
+https://github.com/user-attachments/assets/c0f3a372-450a-44c8-9695-be461e866e74
+
+Starting the game
+
+https://github.com/user-attachments/assets/5e143bfd-69f1-49fa-a5a8-71a5132b69fc
+
+Playing Snake
+
 Quality check:
 
 - [x] It doesn't short circuit
