@@ -11,8 +11,6 @@ This project was an addition to the first project. I had to learn how to design 
 - Dimensions: Board Length: 51mm, Board Width: 36mm, Cut Depth: 1.8mm, Trace Depth: 0.1mm
 - Key design decisions and why: I had to make sure that the board I designed would fit inside the cube.
 
-<!-- <img src="images/design-01.png" alt="Sketch / first idea" width="300" height="224"> -->
-
 ## 2. Tools, software and materials
 
 | Item | Details |
@@ -39,24 +37,29 @@ This project was an addition to the first project. I had to learn how to design 
 
 ### 3.1 Design
 
-I first used claude to tell me which electronic components ı am going to need.
-After that ı downloaded kicad and the faplab libarary for it.
-I opened kicad and used the fablab libaries symboçls to create a pcb schematics and a design from it.
-I opened the svg file on inkscape at used fit to frame to crop it.
-After that ı used my teacher senanur's documantation to check which settings she used on mods. projects and used them to get the rml file.
-I printed the pcb on the ronald machine but it failed because ive forgot to set some of the settings so i reopenned mods and fixed that.
-My next print was successfull and ı starterd solgering ports on the pcb.
-I solgered the xiao aswell and started connecting each part.
-The code was written by claude.
-My board worked successfully with an usb as a power source so I got an lipo battery and solgered one cable of it to the xiao and the other to a switch so that the battery doesnt drain.
-I put every cable inside the cube and ran the game again. It worked 
+I first used Claude to tell me which electronic components I was going to need.
 
+After that I downloaded KiCad and the Fab library for it.
 
+I opened KiCad and used the Fab library's symbols to create a PCB schematic and a design from it.
 
+I opened the SVG file in Inkscape and used fit to frame to crop it.
 
 ### 3.2 Fabrication
 
-How I made it, with photos of me doing it.
+After that I used my teacher Senanur's documentation to check which settings she used on Mods Project and used them to make the RML files.
+
+I milled the PCB on the Roland SRM-20, traces first and then the outline. The first try failed because I forgot to change some of the settings, so I reopened Mods and fixed them.
+
+My second try was successful and I started soldering the sockets onto the PCB.
+
+I soldered the pin headers onto the XIAO as well and started connecting each part.
+
+The code was written by Claude.
+
+My board worked when I used USB for power, so I got a LiPo battery and soldered one of its wires to the XIAO and the other to a switch, so I can turn it off and the battery doesn't drain.
+
+I put all the cables inside the cube and ran the game again. It worked.
 
 <img src="images/process-01.jpg" alt="Milling the PCB" width="300" height="224">
 
@@ -89,8 +92,6 @@ Every attempt that didn't work and what I changed for the next one.
 - Why: I thought they were set.
 - Solution: I re-uploaded the file to Mods and made the RML file again with the correct settings.
 - Files: [DDfcu-v1.rml](files/DDfcu-v1.rml) and [DDEdgeCut-v1.rml](files/DDEdgeCut-v1.rml)
-
-<!-- <img src="images/fail-01.jpg" alt="Attempt 1" width="300" height="224"> -->
 
 ## 5. What I learned
 
