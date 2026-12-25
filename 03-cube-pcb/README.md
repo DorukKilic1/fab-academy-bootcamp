@@ -61,6 +61,10 @@ PCB milling
 
 My second try was successful and I started soldering the sockets onto the PCB.
 
+<img src="images/final-01.jpg" alt="The soldered PCB" width="300" height="224">
+
+My PCB (Soldered)
+
 I soldered the pin headers onto the XIAO as well and started connecting each part.
 
 The code was written by Claude.
@@ -107,10 +111,6 @@ Knowledge and skills I gained during the process.
 ## 6. Final result and future improvements
 
 ### Final result
-
-<img src="images/final-01.jpg" alt="The soldered PCB" width="300" height="224">
-
-My PCB (Soldered)
 
 <img src="images/final-02.jpg" alt="The final cube" width="300" height="224">
 
