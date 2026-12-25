@@ -89,11 +89,12 @@ Every attempt that didn't work and what I changed for the next one.
 
 Knowledge and skills I gained during the process.
 
-- How to do a pcb design
-- How to print an pcb design
-- how to use electronics better
-- how to make sure that an electronics design youve made dont short circuit
+- How to do a PCB design
+- How to print a PCB design
+- How to use electronics better
+- How to make sure that an electronics design you've made doesn't short circuit
 - How to use a switch and a battery.
+- How capacitive touch works and how to integrate it with the XIAO ESP32-S3
 
 ## 6. Final result and future improvements
 
@@ -105,14 +106,14 @@ My PCB (Soldered)
 
 Quality check:
 
-- [ ] It doesn't short circuit
-- [ ] The board fits the cube
-- [ ] The screen works
-- [ ] The controls work
+- [x] It doesn't short circuit
+- [x] The board fits the cube
+- [x] The screen works
+- [x] The controls work
 
 ### What I would improve
 
-- I would make the cables color coded so its easer for me to know which cable does what.
+- I would make the cables color coded so it's easier for me to know which cable does what.
 
 ## Files
 
