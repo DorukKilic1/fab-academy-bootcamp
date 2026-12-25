@@ -49,11 +49,15 @@ I opened KiCad and used the Fab library's symbols to create a PCB schematic and 
 
 My PCB design in KiCad
 
+<img src="images/design-02.png" alt="Schematic in KiCad" width="300" height="224">
+
+My schematic in KiCad
+
 I opened the SVG file in Inkscape and used fit to frame to crop it.
 
 ### 3.2 Fabrication
 
-After that I used my teacher Senanur's documentation to check which settings she used on Mods and used them to make the RML files.
+After that I used [my teacher Senanur's documentation](https://fabacademy.org/2026/labs/hisar/students/senanur-duzenli/week-8/) to check which settings she used on Mods and used them to make the RML files.
 
 I milled the PCB on the Roland SRM-20, traces first and then the outline. The first try failed because I forgot to change some of the settings, so I reopened Mods and fixed them.
 
@@ -146,6 +150,9 @@ Quality check:
 
 | File | Description |
 |---|---|
+| [delete.kicad_sch](files/delete.kicad_sch) | KiCad schematic |
+| [delete.kicad_pcb](files/delete.kicad_pcb) | KiCad PCB design |
+| [delete.kicad_pro](files/delete.kicad_pro) | KiCad project file |
 | [delete-F_Cu.svg](files/delete-F_Cu.svg) | SVG of the traces |
 | [delete-Edge_Cuts.svg](files/delete-Edge_Cuts.svg) | SVG of the board outline |
 | [DDfcu-v2.rml](files/DDfcu-v2.rml) | Milling file for the traces |
