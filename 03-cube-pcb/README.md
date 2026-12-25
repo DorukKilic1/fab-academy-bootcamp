@@ -70,7 +70,7 @@ PCB printing
 
 ### 3.4 How to print a PCB
 
-TODO
+
 
 ## 4. Problems, failed attempts and solutions
 
@@ -89,7 +89,11 @@ Every attempt that didn't work and what I changed for the next one.
 
 Knowledge and skills I gained during the process.
 
-- TODO
+- How to do a pcb design
+- How to print an pcb design
+- how to use electronics better
+- how to make sure that an electronics design youve made dont short circuit
+- How to use a switch and a battery.
 
 ## 6. Final result and future improvements
 
@@ -108,7 +112,7 @@ Quality check:
 
 ### What I would improve
 
-- TODO
+- I would make the cables color coded so its easer for me to know which cable does what.
 
 ## Files
 
