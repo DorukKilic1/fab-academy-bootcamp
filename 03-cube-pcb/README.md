@@ -15,11 +15,11 @@ This project was an addition to the first project. I had to learn how to design 
 
 | Item | Details |
 |---|---|
-| PCB Printing Machine | Roland SRM-20 |
+| PCB Milling Machine | Roland SRM-20 |
 | Testing | Multimeter |
 | PCB Design | KiCad |
 | Modifying the SVG File | Inkscape |
-| Printing Software | Mods Project and Roland |
+| Milling Software | Mods and Roland |
 
 ### Parts on the PCB
 
@@ -47,7 +47,7 @@ I opened the SVG file in Inkscape and used fit to frame to crop it.
 
 ### 3.2 Fabrication
 
-After that I used my teacher Senanur's documentation to check which settings she used on Mods Project and used them to make the RML files.
+After that I used my teacher Senanur's documentation to check which settings she used on Mods and used them to make the RML files.
 
 I milled the PCB on the Roland SRM-20, traces first and then the outline. The first try failed because I forgot to change some of the settings, so I reopened Mods and fixed them.
 
@@ -57,19 +57,19 @@ I soldered the pin headers onto the XIAO as well and started connecting each par
 
 The code was written by Claude.
 
-My board worked when I used USB for power, so I got a LiPo battery and soldered one of its wires to the XIAO and the other to a switch, so I can turn it off and the battery doesn't drain.
+My board worked when I used USB for power, so I got a LiPo battery and soldered one of its cables to the XIAO and the other to a switch, so I can turn it off and the battery doesn't drain.
 
 I put all the cables inside the cube and ran the game again. It worked.
 
 <img src="images/process-01.jpg" alt="Milling the PCB" width="300" height="224">
 
-PCB printing
+PCB milling
 
 https://github.com/user-attachments/assets/acd034b8-c9d8-41ff-bb1e-27a70104be8c
 
-PCB printing
+PCB milling
 
-### 3.3 Mods Project settings
+### 3.3 Mods settings
 
 | Setting | F.Cu | Edge Cuts |
 |---|---|---|
@@ -98,7 +98,7 @@ Every attempt that didn't work and what I changed for the next one.
 Knowledge and skills I gained during the process.
 
 - How to do a PCB design
-- How to print a PCB design
+- How to mill a PCB design
 - How to use electronics better
 - How to make sure that an electronics design you've made doesn't short circuit
 - How to use a switch and a battery.
