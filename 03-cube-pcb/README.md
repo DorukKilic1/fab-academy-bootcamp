@@ -98,8 +98,6 @@ I put all the cables inside the cube and ran the game again. It worked.
 
 ## 4. Problems, failed attempts and solutions
 
-Every attempt that didn't work and what I changed for the next one.
-
 ### Attempt 1
 
 - What happened: I missed some of the settings I should've changed on Mods.
@@ -109,13 +107,11 @@ Every attempt that didn't work and what I changed for the next one.
 
 ## 5. What I learned
 
-Knowledge and skills I gained during the process.
-
 - How to do a PCB design
 - How to mill a PCB design
 - How to use electronics better
 - How to make sure that an electronics design you've made doesn't short circuit
-- How to use a switch and a battery.
+- How to use a switch and a battery
 - How capacitive touch works and how to integrate it with the XIAO ESP32-S3
 
 ## 6. Final result and future improvements
